@@ -1,0 +1,31 @@
+{
+  "app": {
+    "title": "Calculadora de Gordura Corporal",
+    "subtitle": "Método da Marinha dos EUA"
+  },
+  "form": {
+    "height": "Altura (cm)",
+    "weight": "Peso (kg)",
+    "age": "Idade (anos)",
+    "gender": "Sexo",
+    "male": "Masculino",
+    "female": "Feminino",
+    "waist": "Cintura (cm)",
+    "neck": "Pescoço (cm)",
+    "hip": "Quadril (cm)",
+    "calculate": "Calcular",
+    "reset": "Limpar"
+  },
+  "result": {
+    "title": "Seu Resultado",
+    "bodyFat": "Gordura Corporal",
+    "category": "Categoria"
+  },
+  "categories": {
+    "essentialFat": "Gordura Essencial",
+    "athletes": "Atletas",
+    "fitness": "Fitness",
+    "acceptable": "Aceitável",
+    "obese": "Obeso"
+  }
+}

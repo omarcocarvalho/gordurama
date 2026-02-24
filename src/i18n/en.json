@@ -1,0 +1,31 @@
+{
+  "app": {
+    "title": "Body Fat Calculator",
+    "subtitle": "US Navy Method"
+  },
+  "form": {
+    "height": "Height (cm)",
+    "weight": "Weight (kg)",
+    "age": "Age (years)",
+    "gender": "Gender",
+    "male": "Male",
+    "female": "Female",
+    "waist": "Waist (cm)",
+    "neck": "Neck (cm)",
+    "hip": "Hip (cm)",
+    "calculate": "Calculate",
+    "reset": "Reset"
+  },
+  "result": {
+    "title": "Your Result",
+    "bodyFat": "Body Fat",
+    "category": "Category"
+  },
+  "categories": {
+    "essentialFat": "Essential Fat",
+    "athletes": "Athletes",
+    "fitness": "Fitness",
+    "acceptable": "Acceptable",
+    "obese": "Obese"
+  }
+}
